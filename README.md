@@ -35,5 +35,4 @@ My part: Profiles, Profiles settings, Albums
 
 ## Currently
 
-Working through Spring Boot in depth and building out test coverage
-across my Java projects.
+Working on EzFit Application and building out test coverage across my Java projects.
