@@ -31,7 +31,7 @@ Informatics student at New Bulgarian University and SAP mentee. Mostly backend, 
 [EzFit](https://github.com/PetarIvanov03/ezfit) · [Try the demo](https://ez-fit.vercel.app/demo) · ASP.NET Core, PostgreSQL, React, Gemini
 
 <img src="assets/wealth-icon.webp" width="20" align="top" alt="" /> **How much is it all together?**<br />
-[Wealth Management](https://github.com/PetarIvanov03/Wealth-Management) · [Try the demo](https://petarivanov03.github.io/Wealth-Management/#/demo) · React, Supabase, Web Crypto
+[Wealth Management](https://github.com/PetarIvanov03/wealth-management) · [Try the demo](https://petarivanov03.github.io/wealth-management/#/demo) · React, Supabase, Web Crypto
 
 <img src="assets/spendings-icon.webp" width="20" align="top" alt="" /> **Where did the money go?**<br />
 [Spendings](https://github.com/PetarIvanov03/spendings-list) · [Try the demo](https://petarivanov03.github.io/spendings-list/demo/) · React, TypeScript, Supabase
