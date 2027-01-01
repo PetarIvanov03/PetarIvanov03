@@ -28,7 +28,7 @@ Informatics student at New Bulgarian University and SAP mentee. Mostly backend, 
 ## Apps
 
 <img src="assets/ezfit-icon.webp" width="20" align="top" alt="" /> **How much can I still eat today?**<br />
-[EzFit](https://github.com/PetarIvanov03/EzFit) · [Try the demo](https://ez-fit.vercel.app/demo) · ASP.NET Core, PostgreSQL, React, Gemini
+[EzFit](https://github.com/PetarIvanov03/ezfit) · [Try the demo](https://ez-fit.vercel.app/demo) · ASP.NET Core, PostgreSQL, React, Gemini
 
 <img src="assets/wealth-icon.webp" width="20" align="top" alt="" /> **How much is it all together?**<br />
 [Wealth Management](https://github.com/PetarIvanov03/Wealth-Management) · [Try the demo](https://petarivanov03.github.io/Wealth-Management/#/demo) · React, Supabase, Web Crypto
@@ -37,10 +37,10 @@ Informatics student at New Bulgarian University and SAP mentee. Mostly backend, 
 [Spendings](https://github.com/PetarIvanov03/spendings-list) · [Try the demo](https://petarivanov03.github.io/spendings-list/demo/) · React, TypeScript, Supabase
 
 <img src="assets/weather-icon.webp" width="20" align="top" alt="" /> **Do I need a jacket?**<br />
-[Weather](https://github.com/PetarIvanov03/Weather) · [Open it](https://ivanovp.site) · plain JavaScript, Open-Meteo
+[Weather](https://github.com/PetarIvanov03/weather) · [Open it](https://ivanovp.site) · plain JavaScript, Open-Meteo
 
 <img src="assets/nbu-icon.webp" width="20" align="top" alt="" /> **Where are my lectures?**<br />
-[НБУ лекции](https://github.com/PetarIvanov03/nbu-lekcii) · [Get the button](https://petarivanov03.github.io/nbu-lekcii/) · plain JavaScript, Python
+[НБУ лекции](https://github.com/PetarIvanov03/nbu-lectures) · [Get the button](https://petarivanov03.github.io/nbu-lectures/) · plain JavaScript, Python
 
 ## Team projects
 
